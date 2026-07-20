@@ -1,0 +1,9 @@
+{
+  "projects_path": "../Projetos",
+  "scripts_path": "../Scripts",
+  "templates_path": "../Templates",
+  "open_vscode_after_creation": false,
+  "initialize_git": true,
+  "create_initial_commit": true,
+  "use_github_cli": true
+}

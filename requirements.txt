@@ -1,0 +1,6 @@
+# O Dev Toolkit não possui dependências de terceiros para funcionar em tempo
+# de execução: usa somente a biblioteca padrão do Python (>= 3.10).
+#
+# A dependência abaixo é usada apenas para rodar a suíte de testes do
+# próprio toolkit (pytest tests/).
+pytest>=8.0.0
